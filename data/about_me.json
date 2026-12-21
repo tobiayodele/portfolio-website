@@ -2,7 +2,6 @@
   "title": "About Me",
   "icon": "bi bi-person",
   "description": [
-    "I am a second-year Computer Science BSc student at the University of Bristol with a focus on cybersecurity and software engineering.",
-    "You can add multiple items to the description array and they will be rendered as separate paragraphs."
+    "I am a second-year Computer Science BSc student at the University of Bristol with a focus on cybersecurity and software engineering."
   ]
 }

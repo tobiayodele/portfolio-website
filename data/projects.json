@@ -21,6 +21,11 @@
       "title": "Custom Home Lab Machine",
       "url": "/blog/home_server",
       "description": "- Built and configured an Ubuntu Server home lab using Docker for self-hosted applications.\n - Measured power consumption and analysed estimated annual energy costs, documenting setup and results in a technical blog post."
+    },
+    {
+      "title": "2026 CIUK Student Cluster Challange Finalist",
+      "url": "https://www.linkedin.com/posts/computing-insight-uk_we-have-our-cluster-challenge-finalists-share-7528413537392713728-0Up5/",
+      "description": "- Led the University of Bristol's Brunels team to the national finals, placing among the top eight teams in the UK.\n- Optimised high-performance computing workloads through MPI/OpenMP parallelisation, performance benchmarking and hardware-aware tuning.\n- Achieved over 15 TFLOPS in HPL benchmarking while investigating computational efficiency, scalability and energy consumption."
     }
   ]
 }
